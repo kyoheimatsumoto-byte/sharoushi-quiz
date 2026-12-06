@@ -1,11 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
-  <title>社労士クエスト 音声講義</title>
+  <title>社労士 音声講義</title>
   <link>https://kyoheimatsumoto-byte.github.io/sharoushi-quiz/audio.html</link>
   <description>毎朝1分、社労士試験の「今日の1ポイント」。採用実務との接点から学ぶオリジナル講義。</description>
   <language>ja</language>
-  <itunes:author>社労士クエスト</itunes:author>
+  <itunes:author>社労士 音声講義</itunes:author>
+  <item>
+    <title>第1回-1 復習クイズ 雇用「被保険者」（帰り道用）</title>
+    <description> 第1回-1 復習クイズ台本
+
+第1問。雇用保険に入れるのは、週の所定労働時間が、何時間以上の人?……正解は、20時間以上です。
+
+第2問。もうひとつの条件は、何日以上の雇用見込みがあること?……正解は、31日以上です。
+
+最後に、ひっかけの確認です。この20時間は、実際に働いた時間でしょうか?それとも、契約上の時間でしょうか?……正解は、契約上の、所定労働時間です。シフトが伸びて超えた月があっても、契約が週16時間なら対象外のままです。
+
+おつかれさまでした。
+</description>
+    <enclosure url="https://kyoheimatsumoto-byte.github.io/sharoushi-quiz/audio/001-1-r.m4a" length="244521" type="audio/mp4"/>
+    <guid isPermaLink="false">sharoushi-lesson-001-1-r</guid>
+    <pubDate>Sun, 06 Dec 2026 09:06:54 +0000</pubDate>
+  </item>
   <item>
     <title>第1回-1 雇用「被保険者」</title>
     <description> 雇用保険「被保険者」ポイント1
